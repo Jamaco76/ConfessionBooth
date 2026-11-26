@@ -1005,6 +1005,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7375581758632123530, guid: 61c0747f194b51e4d9ff3e18363a848c, type: 3}
+      propertyPath: puzzlePage
+      value: 
+      objectReference: {fileID: 1359388963035161370}
+    - target: {fileID: 7375581758632123530, guid: 61c0747f194b51e4d9ff3e18363a848c, type: 3}
       propertyPath: ConfirmButton
       value: 
       objectReference: {fileID: 7038141354698407610}

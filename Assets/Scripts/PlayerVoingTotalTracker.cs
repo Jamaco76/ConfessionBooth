@@ -9,6 +9,9 @@ public class PlayerVotingTotalTracker : MonoBehaviour
     [SerializeField] private List<PuzzleVotingController> puzzleVotingControllers = new List<PuzzleVotingController>();
     private int[] voteTotals;
 
+
+ 
+
     private string[] Numerials = new string[16]
     { "n","I", "II", "III", "IV", "V",
         "VI", "VII", "VIII", "IX", "X",
@@ -21,8 +24,8 @@ public class PlayerVotingTotalTracker : MonoBehaviour
 
     public void UpdateTotals()
     {
-        
 
+        //set votng for individual player tracking
         puzzleVotingControllers = new List<PuzzleVotingController>(PlayerPanel.GetComponentsInChildren<PuzzleVotingController>(true));
         voteTotals = new int[voteTotalTexts == null ? 0 : voteTotalTexts.Length];
 
@@ -50,7 +53,6 @@ public class PlayerVotingTotalTracker : MonoBehaviour
                     : voteTotals[i].ToString();
             }
         }
-
     }
 
     public int[] GetVoteTotals()

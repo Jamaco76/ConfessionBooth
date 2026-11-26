@@ -5,6 +5,9 @@ using TMPro;
 public class PuzzleVotingController : MonoBehaviour
 {
     [SerializeField] private GameObject playerPanel;
+    [SerializeField] private PuzzlePageController puzzlePage;
+    [SerializeField] private PuzzleManager puzzleManager;
+
     [SerializeField] private GameObject[] VotingImages;
     [SerializeField] private GameObject[] VotingHighlightNames;
     [SerializeField] private GameObject[] VotingIdicators;
@@ -17,7 +20,6 @@ public class PuzzleVotingController : MonoBehaviour
 
     private void Start()
     {
-        
         AddPointerHandlers();
         SetAllObjectsActive(VotingHighlightNames, false);
         SetAllObjectsActive(VotingIdicators, false);
@@ -35,7 +37,7 @@ public class PuzzleVotingController : MonoBehaviour
         PlayerPuzzleController playerPuzzleController = GetComponentInParent<PlayerPuzzleController>();
         playerPanel = playerPuzzleController.gameObject;
         playerVotingTotalTracker = playerPanel.GetComponentInChildren<PlayerVotingTotalTracker>(true);
-      
+        puzzleManager = FindFirstObjectByType<PuzzleManager>();
 
         int indicatorCount = VotingIdicators == null ? 0 : VotingIdicators.Length;
 
@@ -44,9 +46,52 @@ public class PuzzleVotingController : MonoBehaviour
             VotingResults[i] = VotingIdicators[i] != null && VotingIdicators[i].activeSelf;
         }
 
+        DisablePointerHandlers();
         VotingMessage.gameObject.SetActive(true);
         ConfirmButton.SetActive(false);
         playerVotingTotalTracker.UpdateTotals();
+
+        puzzleManager.GetPuzzle(puzzlePage.GetPuzzleCode(), out PuzzleData puzzleData);
+        
+        switch (playerPuzzleController.gameObject.name)
+        {
+            case "P1_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P1VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                    break;
+            case "P2_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P2VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                break;
+            case "P3_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P3VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                break;
+            case "P4_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P4VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                break;
+            case "P5_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P5VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                break;
+            case "P6_PlayerPanel":
+                for (int i = 0; i < VotingResults.Length; i++)
+                {
+                    puzzleData.P6VotingResults[i] = VotingResults[i] ? 1 : 0;
+                }
+                break;
+        }
     }
 
     private void AddPointerHandlers()
@@ -65,6 +110,23 @@ public class PuzzleVotingController : MonoBehaviour
             }
 
             handler.Initialize(this, i);
+        }
+    }
+
+    //disabe pointer handlers when voting is completed
+    private void DisablePointerHandlers()
+    {
+        for (int i = 0; i < VotingImages.Length; i++)
+        {
+            if (VotingImages[i] == null)
+            {
+                continue;
+            }
+            VotingImagePointerHandler handler = VotingImages[i].GetComponent<VotingImagePointerHandler>();
+            if (handler != null)
+            {
+                Destroy(handler);
+            }
         }
     }
 
