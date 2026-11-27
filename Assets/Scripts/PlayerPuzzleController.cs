@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 public class PlayerPuzzleController : MonoBehaviour
 {
-
+    [SerializeField] private GameObject inputPanel;
     [SerializeField] private TMP_InputField codeInput;
     [SerializeField] private Button submitButton;
     [SerializeField] private Button exitButton;
@@ -88,6 +88,6 @@ public class PlayerPuzzleController : MonoBehaviour
     public void ClosePlayerPanel()
     {
         this.gameObject.SetActive(false);
-        puzzleManager.GetComponent<RectTransform>().gameObject.SetActive(true);
+        inputPanel.SetActive(true);
     }
 }

@@ -10,6 +10,7 @@ public class PuzzleManager : MonoBehaviour
     {
         foreach (var puzzle in allPuzzles)
             puzzleLookup[puzzle.code.ToUpper()] = puzzle;
+        ResetPuzzleVotes();
     }
 
     public bool GetPuzzle(string inputCode, out PuzzleData puzzle)
@@ -20,5 +21,18 @@ public class PuzzleManager : MonoBehaviour
     public List<PuzzleData> GetAllPuzzles()
     {
         return allPuzzles;
+    }
+
+    public void ResetPuzzleVotes()
+    {
+        foreach (var puzzle in allPuzzles)
+        {
+            puzzle.P1VotingResults = new int[6];
+            puzzle.P2VotingResults = new int[6];
+            puzzle.P3VotingResults = new int[6];
+            puzzle.P4VotingResults = new int[6];
+            puzzle.P5VotingResults = new int[6];
+            puzzle.P6VotingResults = new int[6];
+        }
     }
 }

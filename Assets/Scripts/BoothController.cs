@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections.Generic;
 
 public class BoothController : MonoBehaviour
 {
@@ -13,6 +14,8 @@ public class BoothController : MonoBehaviour
     [SerializeField] private GameObject[] playerPanels = new GameObject[6];
 
     private string[] playerPasswords = new string[6] { "ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX" };
+
+    [SerializeField] private List<EndingPuzzlePageSetup> endingPuzzlePageSetups = new List<EndingPuzzlePageSetup>();
 
     private void Start()
     {
@@ -42,7 +45,9 @@ public class BoothController : MonoBehaviour
 
         if (code.Equals("END"))
         {
+            endingPuzzlePageSetups.ForEach(setup => setup.SetPuzzleResults());
             endTotalsPanel.SetActive(true);
+
             return;
         }
 
@@ -107,6 +112,11 @@ public class BoothController : MonoBehaviour
                 panel.SetActive(false);
             }
         }
+    }
+
+    public List<EndingPuzzlePageSetup> GetEndingPuzzlePageSetup()
+    {
+        return endingPuzzlePageSetups;
     }
 }
 
