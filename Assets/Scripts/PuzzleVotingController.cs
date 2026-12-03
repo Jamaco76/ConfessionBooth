@@ -92,6 +92,8 @@ public class PuzzleVotingController : MonoBehaviour
                 }
                 break;
         }
+
+        puzzleManager.CompilePuzzleVotes();
     }
 
     private void AddPointerHandlers()

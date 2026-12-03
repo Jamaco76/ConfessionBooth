@@ -22,6 +22,18 @@ public class PuzzleManager : MonoBehaviour
     {
         return allPuzzles;
     }
+    public void CompilePuzzleVotes()
+    {
+        for(int i = 0; i < allPuzzles.Count; i++)
+        {
+            PuzzleData puzzle = allPuzzles[i];
+            for (int j = 0; j < 6; j++)
+            {
+                puzzle.finalVotingResults[j] = 0;
+                puzzle.finalVotingResults[j] = puzzle.P1VotingResults[j] + puzzle.P2VotingResults[j] + puzzle.P3VotingResults[j] + puzzle.P4VotingResults[j] + puzzle.P5VotingResults[j] + puzzle.P6VotingResults[j];
+            }
+        }
+    }
 
     public void ResetPuzzleVotes()
     {

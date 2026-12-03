@@ -9,10 +9,9 @@ public class EndingPuzzlePageSetup : MonoBehaviour
     [SerializeField] private PuzzleManager puzzleManager;
     [SerializeField] private EndingPanelsController endingPanelsController;
     [SerializeField] private TMP_Text puzzleTitle;
-    [SerializeField] private GameObject playerVotesPanel;
-    [SerializeField] private GameObject[] votingResultPrefabs = new GameObject[7];
+    [SerializeField] private GameObject[] PlayerVotingPanels = new GameObject[6];
     [SerializeField] private TMP_Text[] playerVotingTotals = new TMP_Text[6];
-    [SerializeField] private Image[] playerImages = new Image[6];
+    [SerializeField] private GameObject[] playerImages = new GameObject[6];
     [SerializeField] private float baseFontSize = 100f;
     [SerializeField] private float fontSizeReductionPerCharacter = 10f;
     [SerializeField] private float minimumFontSize = 50f;
@@ -31,169 +30,47 @@ public class EndingPuzzlePageSetup : MonoBehaviour
         "XXVI", "XXVII", "XXVIII", "XXIX", "XXX"
     };
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
-        LoadAssignedPuzzle();
-    }
-
-    public void SetPuzzleResults()
-    {
-        if (assignedPuzzle == null && !LoadAssignedPuzzle())
-        {
-            return;
-        }
-
-        int[][] playerVotes =
-        {
-            assignedPuzzle.P1VotingResults,
-            assignedPuzzle.P2VotingResults,
-            assignedPuzzle.P3VotingResults,
-            assignedPuzzle.P4VotingResults,
-            assignedPuzzle.P5VotingResults,
-            assignedPuzzle.P6VotingResults
-        };
-
-        int[] votesReceived = new int[playerVotes.Length];
-        for (int voterIndex = 0; voterIndex < playerVotes.Length; voterIndex++)
-        {
-            if (playerVotes[voterIndex] == null)
-            {
-                continue;
-            }
-
-            int playerCount = Mathf.Min(playerVotes[voterIndex].Length, votesReceived.Length);
-            for (int playerIndex = 0; playerIndex < playerCount; playerIndex++)
-            {
-                if (playerVotes[voterIndex][playerIndex] != 0)
-                {
-                    votesReceived[playerIndex]++;
-                }
-            }
-        }
-
-        for (int playerIndex = 0; playerIndex < playerVotes.Length; playerIndex++)
-        {
-            int voteCount = CountVotes(playerVotes[playerIndex]);
-            SetPlayerTotal(playerIndex, ToRomanNumeral(votesReceived[playerIndex]));
-
-            int prefabIndex = voteCount;
-            if (votingResultPrefabs == null || prefabIndex >= votingResultPrefabs.Length ||
-                votingResultPrefabs[prefabIndex] == null)
-            {
-                Debug.LogWarning("No voting result prefab is assigned for " + voteCount + " votes.", this);
-                continue;
-            }
-
-            GameObject result = Instantiate(votingResultPrefabs[prefabIndex], playerVotesPanel.transform);
-            SetPlayerName(result, playerIndex);
-            SetResultImages(result, playerIndex, playerVotes[playerIndex]);
-        }
-
-    }
-
-    private bool LoadAssignedPuzzle()
-    {
-
-        if (!puzzleManager.GetPuzzle(assignedPuzzleCode, out PuzzleData puzzle) || puzzle == null)
-        {
-            Debug.LogError("Could not find puzzle with code: " + assignedPuzzleCode, this);
-            return false;
-        }
-
+        puzzleManager.GetPuzzle(assignedPuzzleCode, out PuzzleData puzzle);
         assignedPuzzle = puzzle;
 
-        if (puzzleTitle != null)
+    }
+    public void loadPanel()
+    {
+        SetPlayerVoteImages();
+    }
+
+    public void SetPlayerVotingTotals()
+    {
+        for (int i = 0; i < playerVotingTotals.Length; i++)
         {
-            puzzleTitle.text = assignedPuzzle.puzzleName;
+            int voteTotal = assignedPuzzle.finalVotingResults[i];
+            playerVotingTotals[i].text = ToRomanNumeral(voteTotal);
+            float adjustedFontSize = Mathf.Max(baseFontSize - (voteTotal * fontSizeReductionPerCharacter), minimumFontSize);
+            playerVotingTotals[i].fontSize = adjustedFontSize;   
         }
-
-        return true;
     }
 
-    private void SetPlayerTotal(int playerIndex, string totalText)
+    public void SetPlayerVoteImages()
     {
-   
-        TMP_Text total = playerVotingTotals[playerIndex];
-        total.text = totalText;
-        total.fontSize = Mathf.Max(
-            minimumFontSize,
-            baseFontSize - Mathf.Max(0, totalText.Length - 1) * fontSizeReductionPerCharacter);
-    }
-
-    private void SetPlayerName(GameObject result, int playerIndex)
-    {
-       
-        TMP_Text playerName = result.transform.GetChild(0).GetComponent<TMP_Text>();
-       
-        playerName.text = assignedPuzzle.votingOptions[playerIndex];
-        playerName.fontSize = playerNameFontSize;
-        
-    }
-
-    private void SetResultImages(GameObject result, int voterIndex, int[] votes)
-    {
-        if (result.transform.childCount > 1 && playerImages != null &&
-            voterIndex >= 0 && voterIndex < playerImages.Length && playerImages[voterIndex] != null)
+        for (int i = 0; i < PlayerVotingPanels.Length; i++)
         {
-            Image voterImage = result.transform.GetChild(1).GetComponent<Image>();
-            if (voterImage != null)
+           for(int j = 0; j < playerImages.Length; j++)
             {
-                voterImage.sprite = playerImages[voterIndex].sprite;
-                voterImage.color = playerImages[voterIndex].color;
+                if(assignedPuzzle.P1VotingResults[i] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[i].transform);
+                }      
             }
         }
-
-        if (result.transform.childCount <= 2 || votes == null)
-        {
-            return;
-        }
-
-        Transform votedPlayersPanel = result.transform.GetChild(2);
-        List<Image> resultImages = new List<Image>();
-        foreach (Image image in votedPlayersPanel.GetComponentsInChildren<Image>(true))
-        {
-            if (image.transform != votedPlayersPanel &&
-                image.gameObject.name.StartsWith("PlayerImage", StringComparison.Ordinal))
-            {
-                resultImages.Add(image);
-            }
-        }
-
-        int resultImageIndex = 0;
-        for (int playerImageIndex = 0; playerImageIndex < votes.Length; playerImageIndex++)
-        {
-            if (votes[playerImageIndex] == 0 || resultImageIndex >= resultImages.Count ||
-                playerImages == null || playerImageIndex >= playerImages.Length ||
-                playerImages[playerImageIndex] == null)
-            {
-                continue;
-            }
-
-            resultImages[resultImageIndex].sprite = playerImages[playerImageIndex].sprite;
-            resultImages[resultImageIndex].color = playerImages[playerImageIndex].color;
-            resultImageIndex++;
-        }
     }
 
-    private static int CountVotes(int[] votes)
+    public void SetPuzzleTitle()
     {
-        if (votes == null)
-        {
-            return 0;
-        }
-
-        int count = 0;
-        foreach (int vote in votes)
-        {
-            if (vote != 0)
-            {
-                count++;
-            }
-        }
-
-        return count;
+        puzzleTitle.text = assignedPuzzle.puzzleName;
     }
+
 
     private string ToRomanNumeral(int number)
     {

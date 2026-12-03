@@ -45,8 +45,8 @@ public class BoothController : MonoBehaviour
 
         if (code.Equals("END"))
         {
-            endingPuzzlePageSetups.ForEach(setup => setup.SetPuzzleResults());
-            endTotalsPanel.SetActive(true);
+            //endingPuzzlePageSetups.ForEach(setup => setup.SetPuzzleResults());
+            //endTotalsPanel.SetActive(true);
 
             return;
         }
