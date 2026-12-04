@@ -13,7 +13,7 @@ public class BoothController : MonoBehaviour
     [Header("Player Panels")]
     [SerializeField] private GameObject[] playerPanels = new GameObject[6];
 
-    private string[] playerPasswords = new string[6] { "ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX" };
+    private string[] playerPasswords = new string[6] { "SORCIER", "MUSTARDE", "MUSIQUE", "BLEUET", "CELINE", "GATEAU" };
 
     [SerializeField] private EndingPanelsController endingPanelsController;
 
