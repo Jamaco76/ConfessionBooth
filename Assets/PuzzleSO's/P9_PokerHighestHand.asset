@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P9_PokerHighestHand
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Poker Highest Hand
-  code: IX
+  code: XXXII
   introPrompt: A winning hand with such a meaning? none should ever gamble in the
     house of god.
   votingPrompts:

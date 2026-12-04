@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P10_DefaceAge
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Deface Age
-  code: X
+  code: LXXXV
   introPrompt: wut
   votingPrompts:
   - You have done well to find this

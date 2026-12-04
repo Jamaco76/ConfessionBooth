@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P14_SilverTray
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Silver Tray
-  code: XIV
+  code: XCIX
   introPrompt: A silver tray arranged in such a fashion? A rather pointed gesture,
     wouldn't you say?
   votingPrompts:

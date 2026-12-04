@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P6_LetterWithWaxSeal
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Letter With Wax Seal
-  code: VI
+  code: XXVIII
   introPrompt: A sealed letter containing such words? How disgraceful to hide them
     beneath a noble seal.
   votingPrompts:

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P16_HairpinInLock
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Hairpin In Lock
-  code: XVI
+  code: LXXIV
   introPrompt: A hairpin used to pick a lock? Someone clearly had business where
     they did not belong.
   votingPrompts:

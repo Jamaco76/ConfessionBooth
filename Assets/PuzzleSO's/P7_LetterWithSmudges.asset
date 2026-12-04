@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P7_LetterWithSmudges
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Letter With Smudges
-  code: VII
+  code: XLVII
   introPrompt: Smudged ink, you say? Perhaps someone thought their words best left
     unread.
   votingPrompts:

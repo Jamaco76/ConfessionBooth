@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P1_EggCipherLoveNote
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Egg Cipher Love Note
-  code: I
+  code: XCIII
   introPrompt: A love letter concealed within an egg? How peculiar, and yet how revealing.
   votingPrompts:
   - You have done well to find this

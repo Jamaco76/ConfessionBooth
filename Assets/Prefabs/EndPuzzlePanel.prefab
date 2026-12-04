@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8710808222701394992
@@ -109,8 +109,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -81.19354, y: 0}
+  m_SizeDelta: {x: 205.8309, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8950154656007897816
 CanvasRenderer:
@@ -167,8 +167,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 91.49
-  m_fontSizeBase: 91.49
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -206,7 +206,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -31.175781, w: 0}
+  m_margin: {x: 0, y: 0, z: 9.352417, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -339,7 +339,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2859929790700840142
@@ -414,8 +414,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -82.500916, y: 0}
+  m_SizeDelta: {x: 203.2162, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1153064736010031052
 CanvasRenderer:
@@ -472,8 +472,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -529,7 +529,7 @@ GameObject:
   - component: {fileID: 144461680809450049}
   - component: {fileID: 3473947699636442359}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -551,8 +551,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &144461680809450049
 CanvasRenderer:
@@ -609,8 +609,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30.9
-  m_fontSizeBase: 30.9
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -648,7 +648,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -6.536865, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -759,7 +759,7 @@ GameObject:
   - component: {fileID: 3256634148147899487}
   - component: {fileID: 4142175008102610897}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -781,8 +781,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3256634148147899487
 CanvasRenderer:
@@ -812,7 +812,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: XI
+  m_text: XXXXX
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5cc0a6f061c177c49801f93c9b2a000d, type: 2}
   m_sharedMaterial: {fileID: -7086114097438636905, guid: 5cc0a6f061c177c49801f93c9b2a000d, type: 2}
@@ -839,8 +839,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.3
-  m_fontSizeBase: 63.3
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -878,7 +878,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -1.3076172, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -896,7 +896,7 @@ GameObject:
   - component: {fileID: 3271208128182117093}
   - component: {fileID: 9065818777015027557}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -918,8 +918,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3271208128182117093
 CanvasRenderer:
@@ -976,8 +976,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.3
-  m_fontSizeBase: 63.3
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1033,7 +1033,7 @@ GameObject:
   - component: {fileID: 4274346490068597382}
   - component: {fileID: 7310787423609853180}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1055,8 +1055,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4274346490068597382
 CanvasRenderer:
@@ -1113,8 +1113,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.3
-  m_fontSizeBase: 63.3
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1192,7 +1192,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1673341276624520296
@@ -1338,7 +1338,7 @@ GameObject:
   - component: {fileID: 491782465265904443}
   - component: {fileID: 4376167705315205030}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1360,8 +1360,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &491782465265904443
 CanvasRenderer:
@@ -1418,8 +1418,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.3
-  m_fontSizeBase: 63.3
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1497,8 +1497,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -85.11554, y: 0}
+  m_SizeDelta: {x: 197.9869, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7344471487502521390
 CanvasRenderer:
@@ -1555,8 +1555,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1717,6 +1717,7 @@ GameObject:
   - component: {fileID: 8708921852644327138}
   - component: {fileID: 4652096279926390949}
   - component: {fileID: 3159669720799930921}
+  - component: {fileID: 5705341798071470917}
   m_Layer: 5
   m_Name: EndPuzzlePanel
   m_TagString: Untagged
@@ -1784,6 +1785,42 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &5705341798071470917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5916943950917139332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c74c22f3af27a34fa6ac3d84c88d234, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  puzzleData: {fileID: 0}
+  endingPanelsController: {fileID: 0}
+  puzzleTitle: {fileID: 5856988341995740418}
+  PlayerVotingPanels:
+  - {fileID: 8669620862177742675}
+  - {fileID: 2767517807884230913}
+  - {fileID: 519100705019719449}
+  - {fileID: 5776652904216948532}
+  - {fileID: 1032966450607103899}
+  - {fileID: 7298573415423499620}
+  playerVotingTotals:
+  - {fileID: 4142175008102610897}
+  - {fileID: 7310787423609853180}
+  - {fileID: 9065818777015027557}
+  - {fileID: 3473947699636442359}
+  - {fileID: 1195239586337738170}
+  - {fileID: 4376167705315205030}
+  playerImages:
+  - {fileID: 1292058798006433369, guid: 53f8662cafcd12d438c2bf56598d6045, type: 3}
+  - {fileID: 1346763681442562310, guid: bb54e914e86ac5a4dbd5879de5f6aacb, type: 3}
+  - {fileID: 2923082486240732814, guid: b99d06ad38d2f5c4bb1b5fdf0936006e, type: 3}
+  - {fileID: 7033076294250089945, guid: 67c40053ce91c5d4c9588b47486ff36f, type: 3}
+  - {fileID: 3735184431896999870, guid: d0619f654a944b4479c8bfdc85bb5a00, type: 3}
+  - {fileID: 98872092619059746, guid: 8113ae2d4751a6245b9055aa1918acbd, type: 3}
 --- !u!1 &6354579696920135332
 GameObject:
   m_ObjectHideFlags: 0
@@ -1818,8 +1855,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -82.500916, y: 0}
+  m_SizeDelta: {x: 203.2162, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8858121032999438202
 CanvasRenderer:
@@ -1876,8 +1913,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 83.3
-  m_fontSizeBase: 83.3
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1915,7 +1952,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -31.173828, w: 0}
+  m_margin: {x: 0, y: 0, z: 0.20288086, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1955,7 +1992,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7417230841433056012
@@ -2216,8 +2253,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -81.84723, y: 0}
+  m_SizeDelta: {x: 204.5235, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1505538219408300506
 CanvasRenderer:
@@ -2274,8 +2311,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2313,7 +2350,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 5.229492, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2446,7 +2483,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7285146659285963625
@@ -2499,7 +2536,7 @@ GameObject:
   - component: {fileID: 3739308468063515041}
   - component: {fileID: 1195239586337738170}
   m_Layer: 5
-  m_Name: NumberOfVotes
+  m_Name: NumberOfVotesP5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2521,8 +2558,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114.65, y: -37}
-  m_SizeDelta: {x: 125.71, y: 74}
+  m_AnchoredPosition: {x: 89.330055, y: -37}
+  m_SizeDelta: {x: 176.35, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3739308468063515041
 CanvasRenderer:
@@ -2579,8 +2616,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.3
-  m_fontSizeBase: 63.3
+  m_fontSize: 38
+  m_fontSizeBase: 38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2795,7 +2832,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -13.726}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 131.52, y: -62.55121}
+  m_AnchoredPosition: {x: 66, y: -62}
   m_SizeDelta: {x: 225.31, y: 217.5158}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4999207302821937951
@@ -2870,8 +2907,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.159, y: 0}
-  m_SizeDelta: {x: 235.9, y: 148}
+  m_AnchoredPosition: {x: -83.1546, y: 0}
+  m_SizeDelta: {x: 201.9088, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2075664073392339577
 CanvasRenderer:
@@ -2928,8 +2965,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 75
+  m_fontSizeBase: 75
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2981,6 +3018,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8708921852644327138}
     m_Modifications:
+    - target: {fileID: 40349322812986051, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP4
+      objectReference: {fileID: 0}
     - target: {fileID: 477489721507422926, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3057,6 +3098,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerVotesPanel
       objectReference: {fileID: 0}
+    - target: {fileID: 2951331610543125156, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP1
+      objectReference: {fileID: 0}
     - target: {fileID: 3729847666727751838, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3080,6 +3125,10 @@ PrefabInstance:
     - target: {fileID: 3729847666727751838, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3885532878444634259, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP6
       objectReference: {fileID: 0}
     - target: {fileID: 4408541832626696069, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3168,6 +3217,14 @@ PrefabInstance:
     - target: {fileID: 5296016026928003636, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6310006093992727278, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6841046760558912108, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP5
       objectReference: {fileID: 0}
     - target: {fileID: 7268221364005114035, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3345,6 +3402,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8560674953872514294, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+      propertyPath: m_Name
+      value: VotingImagePanelP2
+      objectReference: {fileID: 0}
     - target: {fileID: 8668919296413414416, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3374,8 +3435,38 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+--- !u!1 &519100705019719449 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6310006093992727278, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1032966450607103899 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6841046760558912108, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2767517807884230913 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8560674953872514294, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &4013278724819920581 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7428571001650174770, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5776652904216948532 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 40349322812986051, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7298573415423499620 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3885532878444634259, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
+  m_PrefabInstance: {fileID: 5811211745408482807}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8669620862177742675 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2951331610543125156, guid: 3268bd4009da52649a149c2fceb580cf, type: 3}
   m_PrefabInstance: {fileID: 5811211745408482807}
   m_PrefabAsset: {fileID: 0}

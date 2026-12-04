@@ -6,19 +6,14 @@ using UnityEngine.UI;
 
 public class EndingPuzzlePageSetup : MonoBehaviour
 {
-    [SerializeField] private PuzzleManager puzzleManager;
+    [SerializeField] private PuzzleData puzzleData;
     [SerializeField] private EndingPanelsController endingPanelsController;
     [SerializeField] private TMP_Text puzzleTitle;
     [SerializeField] private GameObject[] PlayerVotingPanels = new GameObject[6];
     [SerializeField] private TMP_Text[] playerVotingTotals = new TMP_Text[6];
     [SerializeField] private GameObject[] playerImages = new GameObject[6];
-    [SerializeField] private float baseFontSize = 100f;
-    [SerializeField] private float fontSizeReductionPerCharacter = 10f;
-    [SerializeField] private float minimumFontSize = 50f;
-    [SerializeField] private float playerNameFontSize = 35f;
+    
 
-    [SerializeField] private string assignedPuzzleCode;
-    private PuzzleData assignedPuzzle;
 
     private readonly string[] numerals =
     {
@@ -30,46 +25,107 @@ public class EndingPuzzlePageSetup : MonoBehaviour
         "XXVI", "XXVII", "XXVIII", "XXIX", "XXX"
     };
 
-    private void Start()
-    {
-        puzzleManager.GetPuzzle(assignedPuzzleCode, out PuzzleData puzzle);
-        assignedPuzzle = puzzle;
-
-    }
+ 
     public void loadPanel()
     {
+        puzzleTitle.text = puzzleData.puzzleName;
         SetPlayerVoteImages();
     }
 
     public void SetPlayerVotingTotals()
     {
-        for (int i = 0; i < playerVotingTotals.Length; i++)
-        {
-            int voteTotal = assignedPuzzle.finalVotingResults[i];
-            playerVotingTotals[i].text = ToRomanNumeral(voteTotal);
-            float adjustedFontSize = Mathf.Max(baseFontSize - (voteTotal * fontSizeReductionPerCharacter), minimumFontSize);
-            playerVotingTotals[i].fontSize = adjustedFontSize;   
-        }
+        SetPlayerVotingTotals(GetPlayerVoteTotals());
     }
 
-    public void SetPlayerVoteImages()
+    public void SetPlayerVotingTotals(int[] voteTotals)
     {
-        for (int i = 0; i < PlayerVotingPanels.Length; i++)
+        if (voteTotals == null || playerVotingTotals == null)
         {
-           for(int j = 0; j < playerImages.Length; j++)
+            return;
+        }
+
+        int totalCount = Mathf.Min(playerVotingTotals.Length, voteTotals.Length);
+        for (int i = 0; i < totalCount; i++)
+        {
+            if (playerVotingTotals[i] != null)
             {
-                if(assignedPuzzle.P1VotingResults[i] == 1)
-                {
-                    Instantiate(playerImages[j], PlayerVotingPanels[i].transform);
-                }      
+                playerVotingTotals[i].text = ToRomanNumeral(voteTotals[i]);
             }
         }
     }
 
-    public void SetPuzzleTitle()
+    public int[] GetPlayerVoteTotals()
     {
-        puzzleTitle.text = assignedPuzzle.puzzleName;
+        int[] voteTotals = new int[6];
+        int[][] playerVotes =
+        {
+            puzzleData == null ? null : puzzleData.P1VotingResults,
+            puzzleData == null ? null : puzzleData.P2VotingResults,
+            puzzleData == null ? null : puzzleData.P3VotingResults,
+            puzzleData == null ? null : puzzleData.P4VotingResults,
+            puzzleData == null ? null : puzzleData.P5VotingResults,
+            puzzleData == null ? null : puzzleData.P6VotingResults
+        };
+
+        for (int voterIndex = 0; voterIndex < playerVotes.Length; voterIndex++)
+        {
+            if (playerVotes[voterIndex] == null)
+            {
+                continue;
+            }
+
+            int playerCount = Mathf.Min(playerVotes[voterIndex].Length, voteTotals.Length);
+            for (int playerIndex = 0; playerIndex < playerCount; playerIndex++)
+            {
+                if (playerVotes[voterIndex][playerIndex] != 0)
+                {
+                    voteTotals[playerIndex]++;
+                }
+            }
+        }
+
+        return voteTotals;
     }
+
+    public void SetPlayerVoteImages()
+    {
+       
+           for(int j = 0; j < playerImages.Length; j++)
+            {
+                if(puzzleData.P1VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[0].transform);
+                }
+
+                if (puzzleData.P2VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[1].transform);
+                }
+
+                if (puzzleData.P3VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[2].transform);
+                }
+
+                if (puzzleData.P4VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[3].transform);
+                }
+
+                if (puzzleData.P5VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[4].transform);
+                }
+
+                if (puzzleData.P6VotingResults[j] == 1)
+                {
+                    Instantiate(playerImages[j], PlayerVotingPanels[5].transform);
+                }
+            
+        }
+    }
+
+  
 
 
     private string ToRomanNumeral(int number)

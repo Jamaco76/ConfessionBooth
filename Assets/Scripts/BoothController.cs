@@ -15,7 +15,7 @@ public class BoothController : MonoBehaviour
 
     private string[] playerPasswords = new string[6] { "ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX" };
 
-    [SerializeField] private List<EndingPuzzlePageSetup> endingPuzzlePageSetups = new List<EndingPuzzlePageSetup>();
+    [SerializeField] private EndingPanelsController endingPanelsController;
 
     private void Start()
     {
@@ -26,13 +26,19 @@ public class BoothController : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Return))
         {
-            SubmitCode();
 
+            SubmitCode();
+            codeInput.text = string.Empty;
         }
         
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             CloseBook();
+        }
+
+        if(Input.GetKeyDown(KeyCode.Tab) || Input.GetKeyDown(KeyCode.B))
+        {
+            endingPanelsController.gameObject.SetActive(false);
         }
     }
 
@@ -45,9 +51,8 @@ public class BoothController : MonoBehaviour
 
         if (code.Equals("END"))
         {
-            //endingPuzzlePageSetups.ForEach(setup => setup.SetPuzzleResults());
-            //endTotalsPanel.SetActive(true);
-
+            endingPanelsController.SetVotingPanels();
+            endingPanelsController.gameObject.SetActive(true);
             return;
         }
 
@@ -112,11 +117,6 @@ public class BoothController : MonoBehaviour
                 panel.SetActive(false);
             }
         }
-    }
-
-    public List<EndingPuzzlePageSetup> GetEndingPuzzlePageSetup()
-    {
-        return endingPuzzlePageSetups;
     }
 }
 

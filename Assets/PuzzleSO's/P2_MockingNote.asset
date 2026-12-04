@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P2_MockingNote
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Mocking Note
-  code: II
+  code: LXVI
   introPrompt: A mocking note, you say? Such insolence disguised as written words.
   votingPrompts:
   - You have done well to find this

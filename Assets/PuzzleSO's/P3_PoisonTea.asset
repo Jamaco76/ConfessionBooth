@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P3_PoisonTea
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Poison Tea
-  code: III
+  code: LXXII
   introPrompt: Poison in the tea? A most dreadful way to serve a guest.
   votingPrompts:
   - You have done well to find this
