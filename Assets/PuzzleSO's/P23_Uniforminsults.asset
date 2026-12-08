@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleData
   puzzleName: Uniform insults
   code: XCVI
-  introPrompt: 
+  introPrompt: 'Who dares insult the king''s honourable guard and their uniforms?
+    most despicable of actions.  '
   votingPrompts:
   - You have done well to find this
   - Most intersting of infromation young one
@@ -22,6 +23,8 @@ MonoBehaviour:
   - God bless thy soul.
   - May you travle the path to absolution with ease.
   - The house of god will always welcome you.
+  - It is best to never lie as the truth will always come to light.
+  - May the king deliver you a belssing for your efforts
   votingOptions:
   - Joseph Louis-Renou Pampadour
   - Narcisse Leopold Deschamps

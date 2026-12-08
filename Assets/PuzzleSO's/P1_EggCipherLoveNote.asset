@@ -22,6 +22,8 @@ MonoBehaviour:
   - God bless thy soul.
   - May you travle the path to absolution with ease.
   - The house of god will always welcome you.
+  - It is best to never lie as the truth will always come to light.
+  - May the king deliver you a belssing for your efforts
   votingOptions:
   - Joseph Louis-Renou Pampadour
   - Narcisse Leopold Deschamps
@@ -30,8 +32,8 @@ MonoBehaviour:
   - Felicte Renee Chance
   - Priscille Daphnee Gisele Brillante
   correctOptions: 000000000000000000000000000000000000000000000000
-  finalVotingResults: 000000000000000000000000000000000000000000000000
-  P1VotingResults: 000000000000000000000000000000000000000000000000
+  finalVotingResults: 010000000000000000000000000000000100000001000000
+  P1VotingResults: 010000000000000000000000000000000100000001000000
   P2VotingResults: 000000000000000000000000000000000000000000000000
   P3VotingResults: 000000000000000000000000000000000000000000000000
   P4VotingResults: 000000000000000000000000000000000000000000000000
