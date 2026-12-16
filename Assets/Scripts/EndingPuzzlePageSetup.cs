@@ -9,11 +9,12 @@ public class EndingPuzzlePageSetup : MonoBehaviour
     [SerializeField] private PuzzleData puzzleData;
     [SerializeField] private EndingPanelsController endingPanelsController;
     [SerializeField] private TMP_Text puzzleTitle;
+    [SerializeField] private TMP_Text code;
     [SerializeField] private GameObject[] PlayerVotingPanels = new GameObject[6];
     [SerializeField] private TMP_Text[] playerVotingTotals = new TMP_Text[6];
     [SerializeField] private GameObject[] playerImages = new GameObject[6];
-    
 
+    private bool isLoaded = false;
 
     private readonly string[] numerals =
     {
@@ -28,7 +29,9 @@ public class EndingPuzzlePageSetup : MonoBehaviour
  
     public void loadPanel()
     {
-        puzzleTitle.text = puzzleData.puzzleName;
+        isLoaded = true;
+        puzzleTitle.text = puzzleData.puzzleName.ToUpper();
+        code.text = puzzleData.code.ToUpper();
         SetPlayerVoteImages();
     }
 
@@ -52,6 +55,8 @@ public class EndingPuzzlePageSetup : MonoBehaviour
                 playerVotingTotals[i].text = ToRomanNumeral(voteTotals[i]);
             }
         }
+
+        
     }
 
     public int[] GetPlayerVoteTotals()
@@ -126,7 +131,10 @@ public class EndingPuzzlePageSetup : MonoBehaviour
     }
 
   
-
+    public bool IsLoaded()
+    {
+        return isLoaded;
+    }
 
     private string ToRomanNumeral(int number)
     {

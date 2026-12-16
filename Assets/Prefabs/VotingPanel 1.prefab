@@ -32,8 +32,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7141831500290639090}
-  - {fileID: 5838765363128973634}
   - {fileID: 6527535320234939686}
+  - {fileID: 5838765363128973634}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -666,8 +666,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5553470034623280735}
-  - {fileID: 4792467894037088874}
   - {fileID: 7600029849722529081}
+  - {fileID: 4792467894037088874}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1495,8 +1495,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4141368289281477872}
-  - {fileID: 7869292912934559847}
   - {fileID: 445029118912209433}
+  - {fileID: 7869292912934559847}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1891,8 +1891,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1493740103369845756}
-  - {fileID: 7770526576627851299}
   - {fileID: 5358494300713913159}
+  - {fileID: 7770526576627851299}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2725,8 +2725,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1567131156472353908}
-  - {fileID: 8167331344188758436}
   - {fileID: 1395374299766876411}
+  - {fileID: 8167331344188758436}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2909,8 +2909,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3559359069106742866}
-  - {fileID: 3752879101141877854}
   - {fileID: 844048563265594445}
+  - {fileID: 3752879101141877854}
   m_Father: {fileID: 4796010360745758140}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

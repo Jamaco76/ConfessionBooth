@@ -28,14 +28,17 @@ public class EndingPanelsController : MonoBehaviour
     {
         foreach (var setup in endingPuzzlePageSetups)
         {
-            setup.loadPanel();
+            if(setup.IsLoaded() == false)
+            {
+                setup.loadPanel();
+            }
         }
         SetVisiblePanel(0);
     }
 
     private void ShowPreviousPanel()
     {
-        if (visiblePanelIndex > 0)
+        if (visiblePanelIndex > 0 )
         {
             SetVisiblePanel(visiblePanelIndex - 1);
         }

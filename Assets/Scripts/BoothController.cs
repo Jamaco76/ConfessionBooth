@@ -49,7 +49,7 @@ public class BoothController : MonoBehaviour
         bool CodeMatches = false;
         int index = 0;
 
-        if (code.Equals("END"))
+        if (code.Equals("ENDINGTHEGAME"))
         {
             endingPanelsController.SetVotingPanels();
             endingPanelsController.gameObject.SetActive(true);

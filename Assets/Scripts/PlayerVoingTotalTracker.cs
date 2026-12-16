@@ -12,10 +12,14 @@ public class PlayerVotingTotalTracker : MonoBehaviour
 
  
 
-    private string[] Numerials = new string[16]
+    private string[] Numerials = new string[31]
     { "n","I", "II", "III", "IV", "V",
         "VI", "VII", "VIII", "IX", "X",
-            "XI", "XII", "XIII", "XIV", "XV"};
+            "XI", "XII", "XIII", "XIV", "XV",
+                "XVI", "XVII", "XVIII", "XIX", "XX",
+                    "XXI", "XXII", "XXIII", "XXIV", "XXV",
+                        "XXVI", "XXVII", "XXVIII", "XXIX", "XXX",
+    };
 
     private void Start()
     {

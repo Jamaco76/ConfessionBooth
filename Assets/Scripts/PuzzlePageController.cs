@@ -8,6 +8,8 @@ public class PuzzlePageController : MonoBehaviour
     [SerializeField] private TMP_Text VotingResultText;
     [SerializeField] private TMP_Text VotingResultMessage;
     [SerializeField] private TMP_Text PageNumber;
+    [SerializeField] private TMP_Text Title;
+    [SerializeField] private TMP_Text Puzlecode;
     [SerializeField] bool isBlank;
     
     [SerializeField] GameObject[] dontClick;
@@ -26,7 +28,15 @@ public class PuzzlePageController : MonoBehaviour
     {
         PageNumber.text = pageNumber.ToString();
     }
+    public void SetTitle(string title)
+    {
+        Title.text = title.ToUpper();
+    }
 
+    public void SetPuzzleCodeText(string code)
+    {
+        Puzlecode.text = code.ToUpper();
+    }
     public void SetVotingResultMessage(string text)
     {
         VotingResultMessage.text = text;
